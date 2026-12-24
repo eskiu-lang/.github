@@ -1,11 +1,14 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/eskiu-lang/eskiu/main/assets/logo.png" alt="Eskiu" width="120">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eskiu-lang/eskiu/main/assets/logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/eskiu-lang/eskiu/main/assets/logo-light.svg" alt="Eskiu logo" width="72">
+  </picture>
 </p>
 
 <h3 align="center">The Eskiu Programming Language</h3>
 
 <p align="center">
-  A systems language with C-style syntax, Go-style interfaces and explicit memory.
+  A systems programming language: native code through LLVM, explicit memory and the C ABI, from firmware to native apps.
   <br>
   <a href="https://eskiu-lang.org">Website</a> ·
   <a href="https://eskiu-lang.org/docs/getting-started.html">Getting started</a> ·
@@ -70,7 +73,7 @@ maintains (gpu, scene, ar, onnx, the ui framework and more) are in
 repository. A package is added by its git URL, at a tag:
 
 ```bash
-eskiuc add gpu --git https://github.com/eskiu-packages/gpu --rev v0.7.1
+eskiuc add gpu --git https://github.com/eskiu-packages/gpu --rev v0.8.1
 ```
 
 To publish one, tag a release and add it to the [package index](https://github.com/eskiu-lang/index)
@@ -79,7 +82,7 @@ package in the index.
 
 ## Tools
 
-The `eskiuc` binary includes a formatter (`eskiuc fmt`), a REPL (`eskiuc repl`) and a package
+The `eskiuc` binary includes a formatter (`eskiuc fmt`), a REPL (`eskiuc repl`, on Windows too) and a package
 manager with git and path dependencies (`eskiuc new`, `add`, `build`, `test`). Editor support
 comes as an extension for VS Code and the editors built on it
 ([Open VSX](https://open-vsx.org/extension/doranteseduardo/eskiu-language)) and through LSP4IJ
